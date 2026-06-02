@@ -1,0 +1,7 @@
+# WiFi Security Tester
+# Core Python dependencies (minimal - most tools are external binaries)
+# pip install -r requirements.txt
+
+# No heavy Python dependencies needed - this tool relies on system binaries:
+# aircrack-ng, reaver, hashcat, cowpatty, wash
+# See README.md for installation instructions
